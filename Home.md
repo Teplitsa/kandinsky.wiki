@@ -12,6 +12,8 @@
 ![screenshot](https://user-images.githubusercontent.com/1734146/30316331-303592bc-97a7-11e7-9764-fdc902cf98d7.jpg)
 
    - выберите _“WordPress”_ и нажмите _"Установить"_
+![wp-select](https://user-images.githubusercontent.com/1734146/30316549-df1fe28c-97a7-11e7-8eb6-8d52f29b8a11.jpg)
+
    - Можно использовать “тестовый” домен.
    - после окончания процесса установки у вас будет первичный работающий сайт. 
 

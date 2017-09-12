@@ -33,12 +33,11 @@
 ### Установка и настройка "Кандинского"   
 
 5. В админ. разделе (“Консоль WordPress“) установите тему сайта “Кандинский”. Для этого:
-   - Сначала скачайте на к себе на компьютер архив темы  kandinsky5-1.zip **([скачать](https://drive.google.com/open?id=0Bzf1GGJnSNCSckZrdVNxLUdzWjQ))**
+   - Сначала скачайте на к себе на компьютер архив темы  kandinsky5-1.zip **([скачать](https://te-st.ru/wp-content/uploads/2017/09/kandinsky5-1.zip))**
  
-   - перейдите в раздел “Внешний вид” на панели слева,
+   - перейдите в раздел “Внешний вид” на панели слева
 ![screenshot006](https://user-images.githubusercontent.com/1734146/30317342-27691368-97aa-11e7-8c94-e83625dcee51.jpg)
 
-   для этого пройдите следующие шаги: 
    - В разделе "Внешний вид > Темы" нажмите "Добавить новую"
 ![screenshot007](https://user-images.githubusercontent.com/1734146/30317597-cff33cac-97aa-11e7-9bff-bb96b0e852d4.jpg)
 

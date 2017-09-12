@@ -17,7 +17,7 @@
    - выберите _“WordPress”_
 ![wp-select](https://user-images.githubusercontent.com/1734146/30316549-df1fe28c-97a7-11e7-8eb6-8d52f29b8a11.jpg)  
 
-   - нажмите _"Установить"_
+   - нажмите _"Установить приложение"_
 ![screenshot003](https://user-images.githubusercontent.com/1734146/30316729-6489d43c-97a8-11e7-903e-c762b694be13.jpg)
 
    - Можно использовать “тестовый” домен.

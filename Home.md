@@ -9,7 +9,7 @@
 2. После оплаты и регистрации хостинга, установите систему _WordPress_.
    - Если вы зарегистрировались на _timeweb.ru_, то у вас есть опция установки _WordPress_ одним кликом. 
    - Зайдите в раздел _“Каталог CMS”_
-![screenshot-cms](https://user-images.githubusercontent.com/1734146/30316193-b8b36930-97a6-11e7-83ee-b047b224ebef.jpg)
+![screenshot](https://user-images.githubusercontent.com/1734146/30316331-303592bc-97a7-11e7-9764-fdc902cf98d7.jpg)
 
    - выберите _“WordPress”_ и нажмите _"Установить"_
    - Можно использовать “тестовый” домен.

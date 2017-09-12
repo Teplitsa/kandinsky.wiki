@@ -45,7 +45,7 @@
 ![screenshot008](https://user-images.githubusercontent.com/1734146/30317820-9570b478-97ab-11e7-8961-ef797b9caf69.jpg)
   
    - Выберите .zip-файл и нажмите "Установить" 
-[kandinsky5-1 (1).zip](https://github.com/Teplitsa/kandinsky/files/1295565/kandinsky5-1.1.zip)
+![screenshot009](https://user-images.githubusercontent.com/1734146/30321092-2286da96-97b5-11e7-929b-50dee8ddaad3.jpg)
 
    - после загрузки темы, активируйте её:
 ![screenshot010](https://user-images.githubusercontent.com/1734146/30321019-dfc5a4e4-97b4-11e7-91db-e01309b545d5.jpg)

@@ -34,6 +34,8 @@
 
 5. В админ. разделе (“Консоль WordPress“) установите тему сайта “Кандинский”. Для этого:
    - перейдите в раздел “Внешний вид” на панели слева,
+![screenshot006](https://user-images.githubusercontent.com/1734146/30317342-27691368-97aa-11e7-8c94-e83625dcee51.jpg)
+
    - загрузите на сайт новую тему - архив  kandinsky-0.1b.zip **([скачать](https://drive.google.com/file/d/0BypcaBV-jDSeYnhBR2JhM2NnR3c/view?usp=drive_web))**,
    - после загрузки темы, активируйте её.
 

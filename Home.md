@@ -11,8 +11,11 @@
    - Зайдите в раздел _“Каталог CMS”_
 ![screenshot](https://user-images.githubusercontent.com/1734146/30316331-303592bc-97a7-11e7-9764-fdc902cf98d7.jpg)
 
-   - выберите _“WordPress”_ и нажмите _"Установить"_
-![wp-select](https://user-images.githubusercontent.com/1734146/30316549-df1fe28c-97a7-11e7-8eb6-8d52f29b8a11.jpg)
+   - выберите _“WordPress”_
+![wp-select](https://user-images.githubusercontent.com/1734146/30316549-df1fe28c-97a7-11e7-8eb6-8d52f29b8a11.jpg)  
+
+   - нажмите _"Установить"_
+![screenshot003](https://user-images.githubusercontent.com/1734146/30316729-6489d43c-97a8-11e7-903e-c762b694be13.jpg)
 
    - Можно использовать “тестовый” домен.
    - после окончания процесса установки у вас будет первичный работающий сайт. 

@@ -47,7 +47,8 @@
    - Выберите .zip-файл и нажмите "Установить" 
 [kandinsky5-1 (1).zip](https://github.com/Teplitsa/kandinsky/files/1295565/kandinsky5-1.1.zip)
 
-   - после загрузки темы, активируйте её.
+   - после загрузки темы, активируйте её:
+![screenshot010](https://user-images.githubusercontent.com/1734146/30321019-dfc5a4e4-97b4-11e7-91db-e01309b545d5.jpg)
 
 6. Должна автоматически открыться страница с мастером настройки темы.
 

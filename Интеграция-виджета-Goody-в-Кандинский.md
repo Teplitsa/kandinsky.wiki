@@ -6,8 +6,11 @@
 6. В текстовое поле **<HEAD> PAGE SECTION INJECTION**  > **ON EVERY PAGE** вставьте следующий текст:
 
 `<код вашего виджета>`
+<br>
 `<!— Goody —>`
+<br>
 `<script src="https://www.goody.im/widget/885f56ec444c67d2e04b4419.js"></script>`
+<br>
 `<!— /Goody —>`
 
 7. Нажмите "Сохранить" и зайдите на свой сайт. Виджет должен работать.

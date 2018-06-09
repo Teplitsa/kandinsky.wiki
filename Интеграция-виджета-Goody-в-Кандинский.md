@@ -4,8 +4,8 @@
 4. Дождитесь установки и активируйте плагин.
 5. Зайдите в Настройки > Header and Footer. Вкладка "Head and footer".
 6. В текстовое поле **<HEAD> PAGE SECTION INJECTION**  > **ON EVERY PAGE** вставьте следующий текст:
-<код вашего виджета>
-<!— Goody —>
-<script src="https://www.goody.im/widget/885f56ec444c67d2e04b4419.js"></script>
-<!— /Goody —>
+> <код вашего виджета>
+> <!— Goody —>
+> <script src="https://www.goody.im/widget/885f56ec444c67d2e04b4419.js"></script>
+> <!— /Goody —>
 7. Нажмите "Сохранить" и зайдите на свой сайт. Виджет должен работать.

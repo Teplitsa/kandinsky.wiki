@@ -2,13 +2,13 @@
 
 После активации, настройки плагина будут доступны во вкладке _Мероприятия_:
 
-![](https://lh3.googleusercontent.com/keep-bbsk/AGk0z-O3nCKeKoLnwzHkAc4Cm028JQ7rPc3x7KcOXp2IybC6PQ3r9qVnxZp8hmzDgcX0A3xRrK4xj_ga_UmxsCNnDv8HqD7vpXPl04gAG78=s1377)
+![](https://knd.te-st.ru/wp-content/uploads/2021/09/5451-1.png)
 
 **Как добавить мероприятие:**
 
 Во вкладке _Мероприятия_ нажмите “Добавить мероприятие”:
 
-![](https://lh3.googleusercontent.com/keep-bbsk/AGk0z-NEhrhLkmQQIoBqIJv3qhEmCPhe6Bkb6m7XgNDOj20BcsTfjPvPEyhxbNjX12u4uUHgHHJk9BCyxdiVOQkLcyzyyeZgJu4OwHHo7HQ=s1302)
+![](https://knd.te-st.ru/wp-content/uploads/2021/09/5452.png)
 
 Здесь вы можете указать название мероприятия, описание, время, место и другие параметры:
 
